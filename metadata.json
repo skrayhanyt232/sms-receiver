@@ -1,0 +1,6 @@
+{
+  "name": "Virtual / Number",
+  "description": "Receive SMS online with temporary virtual phone numbers for OTP verification, featuring live webhook integration, multi-country coverage, live message inbox, and SEO-ready blog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
